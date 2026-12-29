@@ -1,6 +1,6 @@
 {
   "name": "ebt-site3",
-  "version": "1.91.1160",
+  "version": "1.91.1161",
   "description": "Site template for EBT-Vue3 applications",
   "main": "src/index.mjs",
   "private": false,
